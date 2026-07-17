@@ -1,0 +1,13 @@
+{
+  "project_name": "growthroutemedia",
+  "version": "1.0.0",
+  "features": {
+    "google_business_sync": true,
+    "twilio_sms_alerts": true,
+    "local_crm_integration": true
+  },
+  "settings": {
+    "retry_attempts": 3,
+    "log_level": "info"
+  }
+}
